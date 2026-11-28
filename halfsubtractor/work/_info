@@ -1,0 +1,55 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/vlsi/halfsubtractor
+vsub
+!s110 1794224205
+!i10b 1
+!s100 zc5_2BEeo?cKT=;Sz5S[W2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+INM<Aik1RQHY4:zlb]OBLD2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1794222456
+8halfdes.v
+Fhalfdes.v
+!i122 13
+L0 1 8
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1794224205.000000
+!s107 halfdes.v|
+!s90 halfdes.v|
+!i113 1
+Z4 tCvgOpt 0
+vtb
+!s110 1794223789
+!i10b 1
+!s100 1nTa44A37>GQBK?b5:?6;0
+R1
+I;zN^?SiK=gF9X@[F`fP6:0
+R2
+R0
+w1794223781
+8halftb.v
+Fhalftb.v
+!i122 12
+L0 1 11
+R3
+r1
+!s85 0
+31
+!s108 1794223789.000000
+!s107 halftb.v|
+!s90 halftb.v|
+!i113 1
+R4
